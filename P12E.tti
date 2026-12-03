@@ -1,11 +1,11 @@
 DE,Nemboozle Wrong Answer Page
 DS,inserter
-SP,D:\xampp\htdocs\teletext\tools\bamboozle-generator\default-templates\nemboozle\P121-BackTemplate.tti
-PN,12E00
+SP,D:\xampp\htdocs\jamienemeth.co.uk\teletext\services\nemetext\P12E.tti
+PN,12e00
 SC,0000
 PS,8000
 CT,8,T
-RE,0
+OL,28,@@@@@Cu_@|wKpZA`UB_wLs_w}ww]_}_wM@@
 OL,0,        E%%# Ux]G NemetextU'^\ E%H:%M:%S
 OL,1,U|||         |4            |4    |4     
 OL,2,U5jo5?o5?jo5?*/55? 5     
@@ -28,7 +28,7 @@ OL,18, CH BAD LUCK ` YOU'VE BEEN NEMBOOZLED!
 OL,19,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 OL,20,     FPRESS ANY COLOUR TO CONTINUE      
 OL,21,E```````````````````````````````````````
-OL,22,U]MG      MY UPCOMING GIGS p616         
+OL,22,U]MG      MY UPCOMING GIGS p116         
 OL,23,@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 OL,24,A????     B????     C????     F????     
-FL,12B,12B,12B,12B,8FF,100
+FL,12b,12b,12b,12b,8ff,100

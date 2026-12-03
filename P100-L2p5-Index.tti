@@ -2,6 +2,7 @@ DE,Main Menu
 PN,10001
 SC,0001
 PS,8000
+RE,0
 CT,8,T
 OL,26,@hP@NKU]KzjD@CKZDk_fKzkD@CKUfKulD@BKZeKz
 OL,26,AmD@BKUdk_eKunD@AKZck_dKzCCCCC
@@ -20,7 +21,7 @@ OL,16, Type !tv in chat for instructions.
 OL,17,E```````````````````````````````````````
 OL,18,EAbout NemetextG101 E About TeletextG102
 OL,19,ENemboozle!....G152 E A-Z...........G199
-OL,20,EGig List......G616 E TrekkieText...G700
+OL,20,EGig List......G116 E TrekkieText...G700
 OL,21,^_                                      
 OL,22,D]GJoin the Nemethsphere Discord:       
 OL,23,D]Gdiscord.gg/gzu5nf5meM                
@@ -29,6 +30,7 @@ FL,101,152,700,616,8ff,100
 PN,10002
 SC,0002
 PS,8000
+RE,0
 CT,8,T
 OL,26,@hP@NKU]KzjD@CKZDk_fKzkD@CKUfKulD@BKZeKz
 OL,26,AmD@BKUdk_eKunD@AKZck_dKzCCCCC
@@ -47,7 +49,7 @@ OL,16, Type !tv in chat for instructions.
 OL,17,E```````````````````````````````````````
 OL,18,EAbout NemetextG101 E About TeletextG102
 OL,19,ENemboozle!....G152 E A-Z...........G199
-OL,20,EGig List......G616 E TrekkieText...G700
+OL,20,EGig List......G116 E TrekkieText...G700
 OL,22,U]GJamie's (occasional) live streams:   
 OL,23,U]Gtwitch.tv/jamienemeth                
 OL,24,AAbout  BNemboozle!  CTrekkieText  FGigs
@@ -55,6 +57,7 @@ FL,101,152,700,616,8ff,100
 PN,10003
 SC,0003
 PS,8000
+RE,0
 CT,8,T
 OL,26,@hP@NKU]KzjD@CKZDk_fKzkD@CKUfKulD@BKZeKz
 OL,26,AmD@BKUdk_eKunD@AKZck_dKzCCCCC
@@ -63,7 +66,7 @@ OL,3,U^ h]W  uj5`p pp`0 p0ht p0`0pht  U\!
 OL,4,U^`]W  oz5{5k7jwj7jw*}?j7 U\%  
 OL,5,U^~]W   "5o|$j5*}<*}*}<h7}*} U\7   
 OL,6,Uz]^\?    
-OL,8,M TWITCH INDEX                     P200 
+OL,8,M JAMIE'S VIDEOS AND STREAMS       P120 
 OL,10,E```````````````````````````````````````
 OL,11,ESEEING THIS ON JAMIE'S WEBSITE?        
 OL,12, Use the number keys to go to a page    
@@ -73,7 +76,7 @@ OL,16, Type !tv in chat for instructions.
 OL,17,E```````````````````````````````````````
 OL,18,EAbout NemetextG101 E About TeletextG102
 OL,19,ENemboozle!....G152 E A-Z...........G199
-OL,20,EGig List......G616 E TrekkieText...G700
+OL,20,EGig List......G116 E TrekkieText...G700
 OL,22,A]GWatch Jamie's latest YouTube videos: 
 OL,23,A]Gyoutube.com/jamienemeth              
 OL,24,AAbout  BNemboozle!  CTrekkieText  FGigs
@@ -81,6 +84,7 @@ FL,101,152,700,616,8ff,100
 PN,10004
 SC,0004
 PS,8000
+RE,0
 CT,8,T
 OL,26,@hP@NKU]KzjD@CKZDk_fKzkD@CKUfKulD@BKZeKz
 OL,26,AmD@BKUdk_eKunD@AKZck_dKzCCCCC
@@ -99,7 +103,7 @@ OL,16, Type !tv in chat for instructions.
 OL,17,E```````````````````````````````````````
 OL,18,EAbout NemetextG101 E About TeletextG102
 OL,19,ENemboozle!....G152 E A-Z...........G199
-OL,20,EGig List......G616 E TrekkieText...G700
+OL,20,EGig List......G116 E TrekkieText...G700
 OL,22,S]DMake your own quiz! jamienemeth.co.uk
 OL,23,S]D  /teletext/tools/bamboozle-generator
 OL,24,AAbout  BNemboozle!  CTrekkieText  FGigs
@@ -107,6 +111,7 @@ FL,101,152,700,616,8ff,100
 PN,10005
 SC,0005
 PS,8000
+RE,0
 CT,8,T
 OL,26,@hP@NKU]KzjD@CKZDk_fKzkD@CKUfKulD@BKZeKz
 OL,26,AmD@BKUdk_eKunD@AKZck_dKzCCCCC
@@ -125,7 +130,7 @@ OL,16, Type !tv in chat for instructions.
 OL,17,E```````````````````````````````````````
 OL,18,EAbout NemetextG101 E About TeletextG102
 OL,19,ENemboozle!....G152 E A-Z...........G199
-OL,20,EGig List......G616 E TrekkieText...G700
+OL,20,EGig List......G116 E TrekkieText...G700
 OL,22,E]CCheck out the newest part of Nemetext
 OL,23,E]C   on p110: Jamie's very own zine!   
 OL,24,AAbout  BNemboozle!  CTrekkieText  FGigs
